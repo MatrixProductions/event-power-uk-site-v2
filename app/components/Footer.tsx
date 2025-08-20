@@ -1,0 +1,14 @@
+export default function Footer() {
+  return (
+    <footer className="container-p py-10 text-white/60 text-sm">
+      <div className="border-t border-white/10 pt-6 flex flex-col sm:flex-row gap-3 sm:items-center justify-between">
+        <div>© {new Date().getFullYear()} Matrix Productions. All rights reserved.</div>
+        <div className="flex items-center gap-4">
+          <a href="#" className="hover:text-white">Privacy</a>
+          <a href="#" className="hover:text-white">Terms</a>
+          <a href="mailto:sales@event-power.uk" className="hover:text-white">sales@event-power.uk</a>
+        </div>
+      </div>
+    </footer>
+  );
+}

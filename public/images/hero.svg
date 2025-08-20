@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1350" viewBox="0 0 2400 1350">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A2540"/>
+      <stop offset="1" stop-color="#12385F"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#g)"/>
+  <g opacity="0.5">
+    <circle cx="300" cy="1150" r="200" fill="#FFD100"/>
+    <circle cx="2100" cy="200" r="120" fill="#FFD100"/>
+    <rect x="200" y="900" width="2000" height="40" fill="#ffd100" opacity="0.15"/>
+    <rect x="200" y="960" width="2000" height="40" fill="#ffd100" opacity="0.10"/>
+    <rect x="200" y="1020" width="2000" height="40" fill="#ffd100" opacity="0.05"/>
+  </g>
+  <text x="1200" y="680" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="120" fill="#ffffff" opacity="0.25">
+    Matrix Productions — Event Power
+  </text>
+</svg>
